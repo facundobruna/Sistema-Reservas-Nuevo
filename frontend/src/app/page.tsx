@@ -12,7 +12,7 @@ export default function Home() {
         Demo · Fuego Norte · Entrega TP6
       </p>
 
-      <h1 className="mb-4 font-display text-display-md text-foreground">Sistema de Reservas</h1>
+      <h1 className="mb-4 font-display text-display-md text-foreground">reservly</h1>
 
       <p className="mb-10 max-w-md text-sm text-muted-foreground">
         Gestión de reservas para restaurantes. Elegí por dónde entrar: el flujo del comensal o
